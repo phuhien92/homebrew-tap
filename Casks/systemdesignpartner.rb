@@ -1,9 +1,9 @@
 cask "systemdesignpartner" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0"
-  sha256 arm:   "4c27f7816bb9c6b1e4b7bd7f37ee2e92c369bba0d4ee4edff8e0aa3677cf2998",
-         intel: "e3ee298fd50675f09436e2cc7564bd8d02801a77b7f8f5bac1c59bcdd1be3941"
+  version "1.1.0"
+  sha256 arm:   "a4442c0ee87237f9dda5d1f271b21ed97089f9cc82b1524d397264e9680c00bd",
+         intel: "a58e26497ee284fb550ce1792473dec44a594e221a9a42ca878158ddba34a27e"
 
   url "https://github.com/phuhien92/SystemDesignPartner/releases/download/v#{version}/SystemDesignPartner-#{arch}.dmg"
   name "SystemDesignPartner"
